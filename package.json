@@ -1,6 +1,6 @@
 {
   "name": "@global-packages/runbook-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Universal AI-powered Incident Runbook Automation MCP Server — GitHub, Azure DevOps, Confluence, Notion, Filesystem",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",

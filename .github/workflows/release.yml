@@ -1,8 +1,12 @@
 name: Publish Release
 
 on:
-  release:
-    types: [published]
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - "package.json" # Only publish if package.json (version) has been updated
 
 jobs:
   publish:

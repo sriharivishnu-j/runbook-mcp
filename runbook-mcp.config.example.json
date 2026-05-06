@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "type": "github",
+      "name": "My GitHub Org",
+      "repo": "my-org/runbooks",
+      "path": "runbooks/",
+      "branch": "main",
+      "token": "ghp_xxxxxxxxxxxx"
+    },
+    {
+      "type": "azuredevops",
+      "name": "My ADO Wiki",
+      "org": "my-org",
+      "project": "my-project",
+      "wiki": "my-project.wiki",
+      "path": "/Runbooks",
+      "token": "ADO_PAT_xxxxxxxxxxxx"
+    },
+    {
+      "type": "confluence",
+      "name": "My Confluence",
+      "baseUrl": "https://mycompany.atlassian.net",
+      "spaceKey": "OPS",
+      "labelFilter": "runbook",
+      "token": "base64_email:api_token_here"
+    },
+    {
+      "type": "notion",
+      "name": "My Notion",
+      "databaseId": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+      "token": "secret_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    },
+    {
+      "type": "filesystem",
+      "name": "Local Runbooks",
+      "path": "/opt/runbooks",
+      "extension": ".md"
+    }
+  ],
+  "approvalGates": true,
+  "postMortemTemplate": "default",
+  "sessionStoragePath": "~/.runbook-mcp/sessions"
+}
